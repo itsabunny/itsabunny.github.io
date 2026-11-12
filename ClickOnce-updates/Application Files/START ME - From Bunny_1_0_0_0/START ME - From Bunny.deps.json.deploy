@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "START ME - From Bunny/1.0.0": {
+        "runtime": {
+          "START ME - From Bunny.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "START ME - From Bunny/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
